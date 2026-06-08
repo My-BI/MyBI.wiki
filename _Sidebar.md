@@ -1,0 +1,4 @@
+- [Getting started](Home)
+- [Understanding MyBI](Understanding)
+- [Developer guide](Developer)
+- [API reference](API)
